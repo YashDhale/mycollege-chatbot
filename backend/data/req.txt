@@ -1,0 +1,16 @@
+# Core
+faiss-cpu
+sentence-transformers
+numpy
+pandas
+
+# API communication
+requests
+python-dotenv
+
+# (optional) If you use OpenAI-style API calls via OpenRouter
+openai
+
+# Utilities
+tqdm
+
